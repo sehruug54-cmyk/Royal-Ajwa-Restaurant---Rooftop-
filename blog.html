@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Royal Ajwa Restaurant - Rooftop</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: #111;
+      color: white;
+    }
+
+    /* NAVBAR */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      padding: 18px 7%;
+      background: rgba(0,0,0,0.9);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 1000;
+    }
+
+    .logo {
+      color: #d4af37;
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+    }
+
+    nav a:hover {
+      color: #d4af37;
+    }
+
+    /* HERO */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 100px 20px 50px;
+
+      background:
+        linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.7)),
+        url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1600&q=80");
+
+      background-size: cover;
+      background-position: center;
+    }
+
+    .hero h1 {
+      font-size: 52px;
+      color: #d4af37;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 20px;
+      margin-bottom: 25px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 13px 25px;
+      background: #d4af37;
+      color: #111;
+      text-decoration: none;
+      border-radius: 30px;
+      font-weight: bold;
+      margin: 5px;
+    }
+
+    .btn:hover {
+      background: white;
+    }
+
+    /* SECTIONS */
+    section {
+      padding: 80px 8%;
+      text-align: center;
+    }
+
+    section h2 {
+      color: #d4af37;
+      font-size: 35px;
+      margin-bottom: 20px;
+    }
+
+    .about {
+      background: #181818;
+    }
+
+    .about p {
+      max-width: 750px;
+      margin: auto;
+      line-height: 1.8;
+      color: #ddd;
+    }
+
+    /* MENU */
+    .menu {
+      background: #101010;
+    }
+
+    .menu-container {
+      max-width: 900px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+      gap: 20px;
+    }
+
+    .food {
+      background: #1d1d1d;
+      padding: 25px;
+      border-radius: 15px;
+      border: 1px solid #333;
+    }
+
+    .food h3 {
+      color: #d4af37;
+      margin-bottom: 10px;
+    }
+
+    .food p {
+      color: #ccc;
+    }
+
+    /* GALLERY */
+    .gallery {
+      background: #181818;
+    }
+
+    .gallery-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+      gap: 15px;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+      border-radius: 15px;
+      transition: .3s;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.03);
+    }
+
+    /* CONTACT */
+    .contact {
+      background: #101010;
+    }
+
+    .contact p {
+      margin: 12px;
+      color: #ddd;
+    }
+
+    footer {
+      background: #000;
+      text-align: center;
+      padding: 25px;
+      color: #aaa;
+    }
+
+    footer span {
+      color: #d4af37;
+    }
+
+    @media(max-width:700px) {
+      .hero h1 {
+        font-size: 36px;
+      }
+
+      nav {
+        padding: 15px;
+      }
+
+      nav a {
+        margin-left: 8px;
+        font-size: 13px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <div class="logo">Royal Ajwa</div>
+
+    <div>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div>
+      <h1>Royal Ajwa</h1>
+
+      <p>Restaurant • Rooftop • Gujranwala</p>
+
+      <a class="btn" href="#menu">Explore Menu</a>
+
+      <a class="btn"
+         href="https://maps.app.goo.gl/RYTbYvVchEHNVrFZ8"
+         target="_blank">
+         📍 Find Us
+      </a>
+    </div>
+  </section>
+
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+
+    <h2>About Us</h2>
+
+    <p>
+      Welcome to Royal Ajwa Restaurant - Rooftop.
+      Enjoy delicious food, a beautiful rooftop atmosphere
+      and memorable moments with family and friends.
+    </p>
+
+  </section>
+
+
+  <!-- MENU -->
+  <section class="menu" id="menu">
+
+    <h2>Our Menu</h2>
+
+    <div class="menu-container">
+
+      <div class="food">
+        <h3>🍗 BBQ</h3>
+        <p>Delicious BBQ selections</p>
+      </div>
+
+      <div class="food">
+        <h3>🍚 Biryani</h3>
+        <p>Traditional aromatic biryani</p>
+      </div>
+
+      <div class="food">
+        <h3>🍕 Fast Food</h3>
+        <p>Fresh and tasty fast food</p>
+      </div>
+
+      <div class="food">
+        <h3>🥤 Drinks</h3>
+        <p>Refreshing cold drinks</p>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- GALLERY -->
+  <section class="gallery" id="gallery">
+
+    <h2>Gallery</h2>
+
+    <div class="gallery-container">
+
+      <img src="https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?auto=format&fit=crop&w=800&q=80">
+
+      <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=800&q=80">
+
+      <img src="https://images.unsplash.com/photo-1544148103-0773bf10d330?auto=format&fit=crop&w=800&q=80">
+
+      <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80">
+
+    </div>
+
+  </section>
+
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+
+    <h2>Contact Us</h2>
+
+    <p>📍 Main GT Road, Kangni Wala Bazar, Qazi Town, Gujranwala</p>
+
+    <p>📞 +92 300 8172161</p>
+
+    <br>
+
+    <a class="btn"
+       href="tel:+923008172161">
+       📞 Call Now
+    </a>
+
+    <a class="btn"
+       href="https://maps.app.goo.gl/RYTbYvVchEHNVrFZ8"
+       target="_blank">
+       📍 Google Maps
+    </a>
+
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer>
+    © 2026 <span>Royal Ajwa Restaurant</span> — All Rights Reserved
+  </footer>
+
+</body>
+</html>
